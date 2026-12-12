@@ -9,9 +9,13 @@ object_inherit.py / object_overloading.py / object_save.py - Object-oriented fea
 
 Setup and Usage
 
+Clone repository
+git clone [https://github.com](https://github.com/Tsukiyomi-No-Mikoto/user-login-system.git
+cd user-login-system
 1. Install dependencies: 
 
 pip install -r requirements.txt
+
 2. Run the application
 
 python AppUser.py
